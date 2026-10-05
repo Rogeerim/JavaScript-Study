@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somando Numeros</title>
+</head>
+<body>
+    <h1>Somando Valores</h1>
+    <input type="number" name="txtn1" id="txtn1">
+    <input type="number" name="txtn2" id="txtn2">
+    <input type="submit" value="Somar">
+    <input type="submit" value="Multiplicar">
+    <h2 id="result">O resultado é: </h2>
+
+    <script>
+        var Soma1 = window.document.getElementById("txtn1")
+        var Soma2 = window.document.getElementById("txtn2")
+        var Resultado = window.document.getElementById("result")
+        var somaButton = window.document.querySelector('[value="Somar"]')
+        var multiplicarButton = window.document.querySelector('[value="Multiplicar"]')
+
+        somaButton.addEventListener("click", Somar)
+        multiplicarButton.addEventListener("click", Multiplicar)
+
+        function Somar() {
+            var Num1 = Number(Soma1.value)
+            var Num2 = Number(Soma2.value)
+            var Total = Num1 + Num2
+            Resultado.innerText = `O resultado é: ${Total}`
+        }
+
+        function Multiplicar() {
+            var Num1 = Number(Soma1.value)
+            var Num2 = Number(Soma2.value)
+            var Total = Num1 * Num2
+            Resultado.innerText = `O resultado é: ${Total}`
+        }
+    </script>
+</body>
+</html>
