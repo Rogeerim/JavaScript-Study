@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Condicoes JS</title>
+</head>
+<body>
+    <h1>Sistema de multas</h1>
+    Km/h
+    <form action="" method="get">
+        <input type="number" name="ivelocidade" id="velocidade" min="15" max="120" required> <br>
+        Cinto de Segurança
+        <input type="checkbox" name="icinto" id="cinto" required> <br>
+        <input type="submit" value="Verificar" onclick="Calcular()">
+    </form>
+    
+    <script>
+        var velButton = window.document.getElementById("velocidade")
+        var cintoButton = window.document.getElementById("cinto")
+        var calcularButton = window.document.querySelector(['type="submit'])
+
+        function Calcular() {
+            var velVal = Number(velButton.value)
+
+            if (cintoButton.checked) {
+                window.alert("Boa mlk, se o carro tombar ta safe")
+            } else {
+                window.alert("Bota o cinto doente!")
+            }
+
+            if (velVal > 80) {
+                window.alert(`Voce foi multado!, velocidade: ${velVal}Km/h`)
+            } else {
+                window.alert(`Velocidade normal: ${velVal}`)
+            }
+        }
+    </script>
+</body>
+</html>
