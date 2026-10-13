@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Desafio 2 | Verificador de idade</title>
 </head>
 <body>
@@ -15,9 +16,10 @@
         <section class="formSection">
             <form action="" method="post">
                 <label for="iAno">
-                    <input type="number" name="Ano" id="iAno">
+                    Ano de nascimento <input type="number" name="Ano" id="iAno">
                 </label>
                 <label for="iSexo">
+                    Sexo:
                     <input type="radio" name="Sexo" id="iSexo" value="Masculino">Masculino
                     <input type="radio" name="Sexo" id="iSexo" value="Feminino">Feminino                 
                 </label>
@@ -25,12 +27,13 @@
             </form>
         </section>
         <section class="resultSection">
-            <img id="resultImage" src="" alt="Imagem do Resultado">
+            <p style="display: none;">Detectamos...</p>
+            <img id="resultImage" src="https://cdn.pixabay.com/photo/2023/02/18/11/00/icon-7797704_640.png" alt="Imagem do Resultado">
         </section>
     </main>
     <footer>
         <p>
-            Desenvolvido por @Rogeerim
+            Desenvolvido por <strong>@Rogeerim</strong>
         </p>
     </footer>
 </body>
