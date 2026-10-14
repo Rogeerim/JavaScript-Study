@@ -27,7 +27,7 @@ header {
 main {
     background-color: white;
     border-radius: 15px;
-    width: 50%;
+    width: 400px;
     height: 400px;
 }
 
@@ -43,8 +43,26 @@ section.formSection form {
 }
 
 section.formSection form label {
-    margin-bottom: 60px;
-    font-size: 1.2em;
+    margin-bottom: 30px;
+    font-size: 1em;
+}
+
+fieldset {
+    padding-bottom: 80px;
+}
+
+fieldset label#sexoLabel input {
+    margin-left: 10px;
+}
+
+section.formSection form label input {
+    font-size: 1em;
+}
+
+section.formSection form input[type="submit"] {
+    width: 50%;
+    height: 30px;
+    align-self: center;
 }
 
 section.resultSection {

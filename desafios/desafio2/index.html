@@ -14,16 +14,20 @@
     </header>
     <main>
         <section class="formSection">
-            <form action="" method="post">
+            <form action="" method="get">
                 <label for="iAno">
-                    Ano de nascimento <input type="number" name="Ano" id="iAno">
+                    Ano de nascimento <input type="number" name="Ano" id="iAno" value="2006" min="1900" max="2026" autocomplete="bday-year" maxlength="4">
                 </label>
-                <label for="iSexo">
-                    Sexo:
-                    <input type="radio" name="Sexo" id="iSexo" value="Masculino">Masculino
-                    <input type="radio" name="Sexo" id="iSexo" value="Feminino">Feminino                 
-                </label>
-                <input type="submit" value="Verificar">
+                <fieldset style="border: 0px;">
+                    <label for="iSexoM" id="sexoLabel">
+                        Sexo:
+                        <input type="radio" name="Sexo" id="iSexoM" value="Masculino">   Masculino
+                    </label>
+                    <label for="iSexoF" id="sexoLabel">
+                        <input type="radio" name="Sexo" id="iSexoF" value="Feminino">   Feminino
+                    </label>                    
+                </fieldset>
+                <input type="submit" value="Verificar" onclick="CalcIdade()">
             </form>
         </section>
         <section class="resultSection">
@@ -36,5 +40,7 @@
             Desenvolvido por <strong>@Rogeerim</strong>
         </p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
